@@ -1,0 +1,248 @@
+{
+  "train": [
+    {
+      "recording_name": "2023-09-20_171105",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_172851",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_174200",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -26.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_174439",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -26.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_181139",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_100927",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_101416",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_101622",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_101840",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_102500",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_120653",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_121124",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_121327",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_121539",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_122337",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    }
+  ],
+  "val": [
+    {
+      "recording_name": "2023-09-20_174711",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -26.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_175000",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -26.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_102700",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_103140",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_123841",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_124440",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    }
+  ],
+  "test": [
+    {
+      "recording_name": "2023-09-20_175506",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_175703",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-20_180126",
+      "class_name": "100lbs_bomb",
+      "class_id": 0,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -34.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_103728",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_103927",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_105230",
+      "class_name": "15cm_mortar",
+      "class_id": 1,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_120912",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_124241",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": 90.0,
+      "sonar_tilt_deg": -42.0,
+      "num_frames": 100
+    },
+    {
+      "recording_name": "2023-09-21_125924",
+      "class_name": "20lbs_incendiary",
+      "class_id": 2,
+      "sonar_roll_deg": -0.0,
+      "sonar_tilt_deg": -22.0,
+      "num_frames": 100
+    }
+  ]
+}

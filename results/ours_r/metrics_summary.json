@@ -1,0 +1,261 @@
+{
+  "model": "Ours-R (PGFDet, RT-DETR-l)",
+  "table2_metrics": {
+    "Clean_RGB_AP": 97.92,
+    "Clean_Sonar_AP": 79.35,
+    "Degraded_RGB_Mean_AP": 79.18,
+    "Degraded_RGB_Mean_AP50": 91.51,
+    "Degraded_RGB_Mean_AP75": 82.81,
+    "Degraded_RGB_Lv3_AP": 36.28,
+    "Degraded_RGB_Lv3_AP75": 36.62,
+    "Degraded_Sonar_Mean_AP": 75.56,
+    "Degraded_Sonar_Mean_AP50": 97.15,
+    "Degraded_Sonar_Mean_AP75": 82.5,
+    "Degraded_Sonar_Lv2_AP": 70.52
+  },
+  "per_scenario": {
+    "Q1_clean_clean": {
+      "description": "Clean RGB + Clean Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.97917,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "AR100": 0.98144,
+        "per_class_AP": {
+          "100lbs_bomb": 0.99703,
+          "15cm_mortar": 0.96691,
+          "20lbs_incendiary": 0.97356
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.79348,
+        "AP50": 0.98253,
+        "AP75": 0.8551,
+        "AR100": 0.83222,
+        "per_class_AP": {
+          "100lbs_bomb": 0.88385,
+          "15cm_mortar": 0.73508,
+          "20lbs_incendiary": 0.7615
+        }
+      }
+    },
+    "Q2_sev_rgb_clean_sonar": {
+      "description": "Level-2 RGB + Clean Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.89673,
+        "AP50": 1.0,
+        "AP75": 0.96497,
+        "AR100": 0.91089,
+        "per_class_AP": {
+          "100lbs_bomb": 0.95901,
+          "15cm_mortar": 0.80887,
+          "20lbs_incendiary": 0.92229
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.79278,
+        "AP50": 0.98256,
+        "AP75": 0.8575,
+        "AR100": 0.83156,
+        "per_class_AP": {
+          "100lbs_bomb": 0.88292,
+          "15cm_mortar": 0.73624,
+          "20lbs_incendiary": 0.75918
+        }
+      }
+    },
+    "Q2b_blind_rgb_clean_sonar": {
+      "description": "Level-3 RGB (Unseen) + Clean Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.3673,
+        "AP50": 0.66944,
+        "AP75": 0.36662,
+        "AR100": 0.46911,
+        "per_class_AP": {
+          "100lbs_bomb": 0.58098,
+          "15cm_mortar": 0.11849,
+          "20lbs_incendiary": 0.40244
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.79373,
+        "AP50": 0.98169,
+        "AP75": 0.86266,
+        "AR100": 0.83033,
+        "per_class_AP": {
+          "100lbs_bomb": 0.88108,
+          "15cm_mortar": 0.73729,
+          "20lbs_incendiary": 0.76283
+        }
+      }
+    },
+    "Q3m_clean_rgb_med_sonar": {
+      "description": "Clean RGB + Level-1 Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.97884,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "AR100": 0.98111,
+        "per_class_AP": {
+          "100lbs_bomb": 0.99703,
+          "15cm_mortar": 0.96686,
+          "20lbs_incendiary": 0.97262
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.76105,
+        "AP50": 0.97812,
+        "AP75": 0.83463,
+        "AR100": 0.812,
+        "per_class_AP": {
+          "100lbs_bomb": 0.86712,
+          "15cm_mortar": 0.68638,
+          "20lbs_incendiary": 0.72964
+        }
+      }
+    },
+    "Q3s_clean_rgb_str_sonar": {
+      "description": "Clean RGB + Level-2 Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.97917,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "AR100": 0.98144,
+        "per_class_AP": {
+          "100lbs_bomb": 0.99703,
+          "15cm_mortar": 0.96668,
+          "20lbs_incendiary": 0.9738
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.70524,
+        "AP50": 0.9485,
+        "AP75": 0.77162,
+        "AR100": 0.775,
+        "per_class_AP": {
+          "100lbs_bomb": 0.83683,
+          "15cm_mortar": 0.59449,
+          "20lbs_incendiary": 0.6844
+        }
+      }
+    },
+    "Q4m_mod_rgb_med_sonar": {
+      "description": "Level-1 RGB + Level-1 Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.96108,
+        "AP50": 1.0,
+        "AP75": 1.0,
+        "AR100": 0.96789,
+        "per_class_AP": {
+          "100lbs_bomb": 0.96837,
+          "15cm_mortar": 0.94393,
+          "20lbs_incendiary": 0.97095
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.76121,
+        "AP50": 0.97821,
+        "AP75": 0.83484,
+        "AR100": 0.813,
+        "per_class_AP": {
+          "100lbs_bomb": 0.86593,
+          "15cm_mortar": 0.68882,
+          "20lbs_incendiary": 0.72888
+        }
+      }
+    },
+    "Q4s_sev_rgb_med_sonar": {
+      "description": "Level-2 RGB + Level-1 Sonar (Unseen)",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.89602,
+        "AP50": 1.0,
+        "AP75": 0.96451,
+        "AR100": 0.91089,
+        "per_class_AP": {
+          "100lbs_bomb": 0.95678,
+          "15cm_mortar": 0.8095,
+          "20lbs_incendiary": 0.92177
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.76271,
+        "AP50": 0.97477,
+        "AP75": 0.8333,
+        "AR100": 0.81267,
+        "per_class_AP": {
+          "100lbs_bomb": 0.86952,
+          "15cm_mortar": 0.68947,
+          "20lbs_incendiary": 0.72915
+        }
+      }
+    },
+    "Q4e_sev_rgb_str_sonar": {
+      "description": "Level-2 RGB + Level-2 Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.89714,
+        "AP50": 1.0,
+        "AP75": 0.96317,
+        "AR100": 0.91122,
+        "per_class_AP": {
+          "100lbs_bomb": 0.95877,
+          "15cm_mortar": 0.81076,
+          "20lbs_incendiary": 0.92189
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.70509,
+        "AP50": 0.95085,
+        "AP75": 0.76887,
+        "AR100": 0.77478,
+        "per_class_AP": {
+          "100lbs_bomb": 0.83815,
+          "15cm_mortar": 0.59384,
+          "20lbs_incendiary": 0.68327
+        }
+      }
+    },
+    "Q4b_blind_rgb_med_sonar": {
+      "description": "Level-3 RGB (Unseen) + Level-1 Sonar",
+      "rgb": {
+        "n_images": 900,
+        "AP": 0.3584,
+        "AP50": 0.65114,
+        "AP75": 0.36577,
+        "AR100": 0.45556,
+        "per_class_AP": {
+          "100lbs_bomb": 0.58249,
+          "15cm_mortar": 0.109,
+          "20lbs_incendiary": 0.3837
+        }
+      },
+      "sonar": {
+        "n_images": 900,
+        "AP": 0.76274,
+        "AP50": 0.97703,
+        "AP75": 0.83631,
+        "AR100": 0.81033,
+        "per_class_AP": {
+          "100lbs_bomb": 0.86424,
+          "15cm_mortar": 0.68995,
+          "20lbs_incendiary": 0.73403
+        }
+      }
+    }
+  }
+}
